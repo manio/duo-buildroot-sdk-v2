@@ -36,9 +36,9 @@ pushd ${output_dir}
 
 genimage --config ${TOP_DIR}/device/${MV_BOARD}/genimage.cfg --rootpath fs/ --inputpath ${PWD} --outputpath ${PWD}
 if [ $? -eq 0 ]; then
-    echo "gnimage for ${MV_BOARD} success!"
+    echo "genimage for ${MV_BOARD} success!"
 else
-    echo "gnimage for ${MV_BOARD} failed!"
+    echo "genimage for ${MV_BOARD} failed!"
 fi
 
 popd
